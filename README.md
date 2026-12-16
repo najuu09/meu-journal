@@ -1,4 +1,4 @@
-# meu journal 🎀
+#  Meu Diário/Journal📝
 
 Um caderno/diário que roda no navegador, feito em um único arquivo HTML.
 
